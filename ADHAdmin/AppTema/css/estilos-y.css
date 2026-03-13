@@ -1,0 +1,312 @@
+﻿@charset "utf-8";
+/* CSS Document */
+@font-face {
+    font-family: 'HelveticaNeue-Medium';
+    src: url('../font/original_HelveticaNeue-Medium.eot?#iefix') format('embedded-opentype'), url('../font/original_HelveticaNeue-Medium.woff') format('woff'), url('../font/original_HelveticaNeue-Medium.ttf') format('truetype'), url('../font/original_HelveticaNeue-Medium.eot') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+.aviso-privacidad {
+    color: #737272;
+    text-align: center;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+a:link {
+    color: inherit;
+}
+
+/* visited link */
+a:visited {
+    color: inherit;
+}
+
+/* mouse over link */
+a:hover {
+    color: inherit;
+}
+
+/* selected link */
+a:active {
+    color: inherit;
+}
+
+
+.bg-inicio {
+    background: url(../images/menu-bg_modulos.jpg) no-repeat center -30px fixed;
+    background-size: cover;
+    height: 100%;
+}
+
+.top {
+    background-color: #efefef;
+    height: auto;
+    width: 100%;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.top img {
+    max-width: 120px;
+}
+.top span {
+    width: 100%;
+    text-align: right;
+    margin-top: 2px;
+}
+.navbar-right{
+    position: absolute;
+    right: 8% !important;
+    top: 14px;
+    color: #999c9e;
+}
+.titulo {
+    float: left;
+    font-size: 30px;
+    color: #5d5d5d;
+    text-transform: uppercase;
+    margin: 32px 0px 0px 17px;
+    border-left: 3px solid #ef4457;
+}
+.txt-usuario {
+    margin-top: 17px !important;
+    color: #999c9e;
+}
+.txt-ayuda {
+    color: #006e9a;
+}
+.txt-cerrar {
+    color: #CB2228;
+}
+.txt-usuario, .txt-ayuda, .txt-cerrar {
+    font-size: 12px;
+    float: right;
+}
+.txt-ayuda, .txt-cerrar {
+    text-transform: uppercase;
+}
+.no-padding {
+    padding: 0!important;
+}
+/***estilos circulo***/
+.ch-item {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    position: relative;
+    cursor: default;
+    box-shadow: inset 0 0 0 16px rgba(255,255,255,0.6),  0 1px 2px rgba(0,0,0,0.1);
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    -ms-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+.ch-img-1 {
+    background-image: url(../images/img-01-empresas.jpg);
+}
+.ch-img-2 {
+    background-image: url(../images/img-13-personal.png);
+}
+.ch-img-3 {
+    background-image: url(../images/img-03-nutricion.jpg);
+}
+.ch-img-4 {
+    background-image: url(../images/img-04-medico.jpg);
+}
+.ch-img-5 {
+    background-image: url(../images/img-05-fisico.jpg);
+}
+.ch-img-6 {
+    background-image: url(../images/img-06-staff.jpg);
+}
+.ch-img-7 {
+    background-image: url(../images/img-07-proveedores.jpg);
+}
+.ch-img-8 {
+    background-image: url(../images/img-08-calendario.jpg);
+}
+.ch-img-9 {
+    background-image: url(../images/img-09-seguridad.jpg);
+}
+.ch-img-10 {
+    background-image: url(../images/img-10-catalogos.jpg);
+}
+.ch-img-11 {
+    background-image: url(../images/img-11-reportes.jpg);
+}
+.ch-img-12 {
+    background-image: url(../images/boss.png);
+}
+
+.ch-img-13 {
+    background-image: url(../images/img-14-licenciamiento.png);
+}
+.ch-img-18 {
+    background-image: url(../images/boss.png);
+}
+.ch-img-19 {
+    background-image: url(../images/img-13-personal.png);
+}
+  
+.ch-info {
+    cursor:pointer;
+    position: absolute;
+   background-color:var(--mainColorHexa) !important;
+    width: inherit;
+    height: inherit;
+    border-radius: 50%;
+    opacity: 0;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    -ms-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    -webkit-transform: scale(0);
+    -moz-transform: scale(0);
+    -o-transform: scale(0);
+    -ms-transform: scale(0);
+    transform: scale(0);
+    -webkit-backface-visibility: hidden;
+}
+.ch-info h3 {
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin: 0 30px;
+    padding: 5px 0 0 0;
+    height: 140px;
+    text-shadow: 0 0 1px #fff,  0 1px 2px rgba(0,0,0,0.3);
+}
+.ch-info p {
+    color: #fff;
+    padding: 10px 5px;
+    font-style: italic;
+    margin: 0 30px;
+    font-size: 12px;
+    border-top: 1px solid rgba(255,255,255,0.5);
+    opacity: 0;
+    -webkit-transition: all 1s ease-in-out 0.4s;
+    -moz-transition: all 1s ease-in-out 0.4s;
+    -o-transition: all 1s ease-in-out 0.4s;
+    -ms-transition: all 1s ease-in-out 0.4s;
+    transition: all 1s ease-in-out 0.4s;
+}
+.ch-info p a {
+    display: block;
+    color: #fff;
+    color: rgba(255,255,255,0.7);
+    font-style: normal;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 9px;
+    letter-spacing: 1px;
+    padding-top: 4px;
+    font-family: 'Open Sans', Arial, sans-serif;
+}
+.ch-info p a:hover {
+    color: #fff222;
+    color: rgba(255,242,34, 0.8);
+}
+.ch-item:hover {
+    box-shadow: inset 0 0 0 1px rgba(7,43,96,0.1),  0 1px 2px rgba(0,0,0,0.1);/**directo**/
+}
+.ch-item:hover .ch-info {
+    -webkit-transform: scale(1);
+    -moz-transform: scale(1);
+    -o-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+    opacity: 1;
+}
+.ch-item:hover .ch-info p {
+    opacity: 1;
+}
+.ch-grid {
+	margin: 4vh 0 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+}
+
+.ch-grid:after,
+.ch-item:before {
+	content: '';
+    display: table;
+}
+
+.ch-grid:after {
+	clear: both;
+}
+
+.ch-grid li {
+	width: 220px;
+	height: 220px;
+	display: inline-block;
+	margin: 20px;
+}
+.ch-item img {
+    width: 90px;
+    margin-top: 40px;
+}
+
+.ch-item input {
+    width: 90px;
+    margin-top: 27px;
+}
+
+.ch-item image {
+    width: 90px;
+    margin-top: 40px;
+}
+
+.ch-border {
+    border: 7px solid #fff;
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+  
+#EMPRESAS{
+    background:#fff;
+
+}
+
+.ch-img{
+ cursor: pointer;
+}
+.ch-img-1:hover{
+    /*background-image:url("../images/ico-empresas.svg");
+    background-color:#939393;
+    z-index:9999;*/
+    cursor: pointer;
+}
+
+.ch-img-10:hover {
+     cursor: pointer;
+}
+
+.ch-img-2:hover {
+     cursor: pointer;
+}
+
+.ch-img-9:hover {
+     cursor: pointer;
+}
+
+.ch-img-4:hover {
+     cursor: pointer;
+}
+.aviso-privacidad{
+    /*margin: 5vh;*/
+}

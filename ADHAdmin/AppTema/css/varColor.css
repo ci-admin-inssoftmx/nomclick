@@ -1,0 +1,36 @@
+﻿/** Cambio de color **/
+
+
+:root {
+  --mainColor: #FF5722;
+  --secondColor: #ACE217;
+  --complementaryColor: #dd3333;  
+  --obligatorioColor: #ACE217;
+  --mainColorHexa: rgb(255,87,34,0.8);
+
+}
+ 
+
+.backgroundMain{
+    background-color:var(--mainColor) !important;
+}
+.colorMain{
+    color:var(--mainColor) !important;
+}
+
+
+.backgroundSecond{
+    background-color:var(--secondColor) !important;
+}
+.colorSecond{
+    color:var(--secondColor) !important;
+}
+
+
+.backgroundComplementary{
+    background-color:var(--complementaryColor) !important;
+}
+.colorComplementary{
+    color:var(--complementaryColor) !important;
+}
+

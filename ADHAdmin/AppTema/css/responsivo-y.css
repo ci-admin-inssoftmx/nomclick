@@ -1,0 +1,31 @@
+@charset "utf-8";
+
+/* CSS Document */
+@media (max-width:480px) {
+.img-top {
+    height: auto;
+    width: 100%;
+}
+.titulo {
+    font-size: 18px;
+    margin: 22px 0px 20px 17px;
+}
+	.txt-usuario {
+    margin-top: 7px !important;
+	}
+	.nav.navbar-right > li > a:first-child{
+        display:none;
+	}
+    .navbar-right {
+        width: 112px;
+        display: flex;
+    }
+    .circular{
+        width:50px;
+        height:50px;
+    }
+
+    .circular img{
+        margin:10px 0 0  0;
+    }
+}

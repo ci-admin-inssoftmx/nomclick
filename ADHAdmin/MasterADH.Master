@@ -1,0 +1,436 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterADH.master.cs" Inherits="ADHAdmin.MasterADH" %>
+
+<%@ Register Src="WfBusquedaSocio.ascx" TagName="WfBusquedaSocio" TagPrefix="uc1" %>
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta http-equiv="Expires" content="0" />
+    <meta http-equiv="Last-Modified" content="0" />
+    <meta http-equiv="Cache-Control" content="no-cache, mustrevalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="content-type" content="application/vnd.ms-excel; charset=UTF-8" />
+    <meta name="viewport" content="initial-scale=1" />
+    <link rel="shortcut icon" href="AppTema/imagenes/menu/faviconADH.ico" />
+    <title>All Do Healthy</title>
+
+    <%-- Estilos --%>
+    <link href="AppTema/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="AppTema/font-awesome/css/font-awesome.css" rel="stylesheet" />
+    <link href="AppTema/font-awesome/css/iconos-nom-035.css" rel="stylesheet" />
+    <link href="AppTema/css/animate.css" rel="stylesheet" />
+    <link href="AppTema/css/style.css" rel="stylesheet" />
+    <link href="AppTema/css/varColor.css" rel="stylesheet" />
+    <link href="AppTema/css/styleHistoria.css" rel="stylesheet" />
+    <link href="AppTema/css/style-general.css" rel="stylesheet" />
+    <link href="AppTema/css/animate.css" rel="stylesheet" />
+    <link href="AppTema/tabs/css/easy-responsive-tabs.css" rel="stylesheet" />
+    <link href="AppTema/menu/css/flexnav.css" rel="stylesheet" />
+    <link href="AppTema/css/leafbox.css" rel="stylesheet" />
+    <link href="AppTema/bootstrap/css/bootstrap-datetimepicker.min.css" rel="stylesheet" />
+    <link href="AppTema/bootstrap/css/bootstrap-treeview.min.css" rel="stylesheet" />
+
+    <!--Migracion - boostrap 4  -->
+    <link href="AppTema/css/style-migracion.css" rel="stylesheet" />
+    <link href="AppTema/js/DataTables/DataTables-1.10.18/css/jquery.dataTables.min.css" rel="stylesheet" />
+    <script src="AppTema/js/jquery-3.3.1.min.js"></script>
+
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/5e34b64ba89cda5a188388dc/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+
+        if (history.forward(1)) {
+            location.replace(history.forward(1));
+        }
+
+        $(document).ready(function () {
+            agregarScriptModulo();
+        });
+
+        function agregarScriptModulo() {
+            var modulo = location.pathname.toString();
+            var scriptRutas = [];
+
+            if (modulo.indexOf('WfLicenciamiento.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesLicenciamiento.js');
+            } else if (modulo.indexOf('WfEmpresas.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesEmpresas.js');
+            } else if (modulo.indexOf('WfSubEmpresas.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesSubEmpresa.js');
+            } else if (modulo.indexOf('WfCentroDeTrabajo.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesCentroDeTrabajo.js');
+            } else if (modulo.indexOf('WfPersonalEmpresa.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesPersonalEmpresa.js');
+            } else if (modulo.indexOf('WfCargaMasiva.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesCargaMasiva.js');
+            } else if (modulo.indexOf('WfCargasMasivas.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesCargasMasivas.js');
+            } else if (modulo.indexOf('WfUsuarios.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesUsuarios.js');
+            } else if (modulo.indexOf('WfPoliticas.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesPoliticas.js');
+            } else if (modulo.indexOf('WfPanelGeneral.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesPanelGeneral.js');
+            } else if (modulo.indexOf('WfIdentificacion.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesIdentificacion.js');
+            } else if (modulo.indexOf('WfAnalisis.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesAnalisis.js');
+            } else if (modulo.indexOf('WfPrevencion.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesPrevencion.js');
+            } else if (modulo.indexOf('WfCentroDeNotificaciones.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesCentroDeNotificaciones.js');
+            } else if (modulo.indexOf('WfBuzonDeQuejas.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesBuzonDeQuejas.js');
+            } else if (modulo.indexOf('WfAyuda.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesAyuda.js');
+            } else if (modulo.indexOf('WfPlanDeAccion.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesPlanDeAccion.js');
+            } else if (modulo.indexOf('WfCarpetaDigital.aspx') >= 0) {
+                scriptRutas.push('AppTema/js/funcionesCarpetaDigital.js');
+            } else {
+                scriptRutas.push('AppTema/js/funcionesActividadesDeportivas.js');
+                scriptRutas.push('AppTema/js/funcionesConsultaNutricional.js');
+                scriptRutas.push('AppTema/js/planFisico.js');
+                scriptRutas.push('AppTema/js/funcionesContadorPasos.js');
+                scriptRutas.push('AppTema/js/funcionesNotaEvolucion.js');
+                scriptRutas.push('AppTema/js/funcionesMediciones.js');
+                scriptRutas.push('AppTema/js/funcionesHistoriaClinica.js');
+                scriptRutas.push('AppTema/js/field.js');
+                scriptRutas.push('AppTema/js/fieldRiesgo.js');
+                scriptRutas.push('AppTema/js/fieldRiesgoTrabajo.js');
+                scriptRutas.push('AppTema/js/FuncionesReporteEvalMedicaCandidatos.js');
+                scriptRutas.push('AppTema/js/funcionesReporteAtencionMedicaPrimaria.js');
+                scriptRutas.push('AppTema/js/funcionesReporteMediciones.js');
+                scriptRutas.push('AppTema/js/funcionesReporteIndicadores.js');
+            }
+
+            $.each(scriptRutas, function (i, v) {
+                var scriptRuta = document.createElement('script');
+
+                scriptRuta.type = 'text/javascript';
+                scriptRuta.src = v;
+
+                $(document).find('body').append(scriptRuta);
+            });
+        }
+    </script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server" enctype="multipart/form-data" onkeypress="if (event.keyCode == 13) event.returnValue = false;" autocomplete="Off">
+        <asp:ScriptManager ID="ScriptManager1" runat="server" EnableScriptGlobalization="true"></asp:ScriptManager>
+        <div>
+            <div id="pnlMensaje" style="display: none">
+                <div class="proteccion"></div>
+                <div class="alert_general">
+                    <div class="contenido-ventana">
+                        <div class="" role="document">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title col-12" id="exampleModalLongTitle">Aviso de Privacidad</h5>
+                                </div>
+                                <div class="modal-body1">
+                                    <div class="privacidad">
+                                        <span id="lblTextoMensaje">No cuenta con aviso de privacidad.</span>
+                                    </div>
+                                </div>
+                                <br />
+                                <div class="modal-footer no-padding">
+                                    <div class="text-center spaceForm  col-md-12">
+                                        <button type="button" id="btnAceptar" class="btn btn-red" onclick="ocultaAvisoEmpresa();">Aceptar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <%--Mensaje para validaciones de campos obligatorios--%>
+            <div id="mensajeGeneral" style="display: none">
+                <div class="proteccion"></div>
+                <div class="alert_general">
+                    <div class="contenido-ventana">
+                        <div class="" role="document">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h4 class="modal-title"></h4>
+                                </div>
+                                <div class="modal-body">
+                                    <p>
+                                        <span id="lblTextoMensajeGeneral">Muestra mensaje de campos obligatorios.</span>
+                                    </p>
+                                    <div class="modal-img">
+                                        <img id="imagenMensajeGeneral" src="AppTema/images/icon-alerta80.png" />
+                                    </div>
+                                </div>
+                                <div class="modal-footer">
+                                    <div class="col-12 text-center">
+                                        <button type="button" id="aceptarMsjGeneral" class="btn btn-red" onclick="ocultaMensajeGeneral();autoFocus();">Aceptar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <%--Mensaje para validaciones de campos obligatorios y refresh de la pagina--%>
+            <div id="mensajeGeneralRefresh" style="display: none">
+                <div class="proteccion"></div>
+                <div class="alert_general">
+                    <div class="contenido-ventana">
+                        <div class="" role="document">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h4 class="modal-title"></h4>
+                                </div>
+                                <div class="modal-body">
+                                    <p>
+                                        <span id="lblTextoMensajeGeneralMediciones">Muestra mensaje de campos obligatorios.</span>
+                                    </p>
+                                    <div class="modal-img">
+                                        <img id="imagenMensajeGeneralMediciones" src="AppTema/images/icon-alerta80.png" />
+                                    </div>
+                                </div>
+                                <div class="modal-footer">
+                                    <div class="col-12 text-center">
+                                        <button type="button" id="aceptar" class="btn btn-red" onclick="ocultaMensajeGeneralMediciones();">Aceptar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <%--Mensaje para validaciones colaborador cargado--%>
+            <div id="mensajeColaborador" style="display: none">
+                <div class="proteccion"></div>
+                <div class="alert_general">
+                    <div class="contenido-ventana">
+                        <div role="document">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h4 class="modal-title"></h4>
+                                </div>
+                                <div class="modal-body">
+                                    <p>
+                                        <span>Es necesario cargar un colaborador.</span>
+                                    </p>
+                                    <div class="modal-img">
+                                        <img src="AppTema/images/icon-alerta80.png" />
+                                    </div>
+                                </div>
+                                <div class="modal-footer">
+                                    <div class="col-md-12 text-center">
+                                        <button type="button" class="btn btn-red" onclick="ocultaMensajeColaborador();">Aceptar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <%--giff para peticiones ajax--%>
+            <div id="gifCocaCola" style="display: none">
+                <div class="proteccionGif"></div>
+                <div class="alert_general_gif">
+                    <div class="contenido-ventana">
+                        <div role="document">
+                            <div class="centrado">
+                                <h4 class="modal-title"></h4>
+                                <img src="AppTema/gif/coca-cola.gif" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div id="divCentroDeTrabajoPatron" style="display: none">
+                <div class="proteccion"></div>
+                <div class="modalPrevenir">
+                    <div class="modalCentroDeTrabajoContainer">
+                        <div class="modalCentroDeTrabajo">
+                            <h2 class="text-center">Selecciona uno de tus centros de trabajo</h2>
+                            <label id="lblMensajesCentrosPatron" style="display: none"></label>
+                            <div class="c-ext scrollCentroNoti">
+                                <div style="padding: 10px 10%" class="d-flex justify-content-center justify-content-around">
+                                    <div id="divCentrosAsignadosPatron"></div>
+
+
+
+                                </div>
+                            </div>
+                            <div style="padding: 10px 20%" class="d-flex justify-content-center justify-content-around">
+                                <button type="button" class="btn btn-red" onclick="fn_asignaSesionCentroDeTrabajo();">Aceptar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <nav class="navbar-default navbar-static-side" role="navigation">
+                <div class="sidebar-collapse">
+                    <ul class="nav metismenu" id="side-menu">
+                        <li class="nav-header">
+                            <div class="dropdown profile-element">
+                                <span class="imagen-vidasaludable">
+                                    <img id="ImgBtnMenu" src="#" onclick="redirectMenu()" style="display: none" />
+                                </span>
+                            </div>
+                            <div class="logo-element">
+                                Menú
+                            </div>
+                        </li>
+
+                        <asp:PlaceHolder ID="PhModulos" runat="server"></asp:PlaceHolder>
+
+                    </ul>
+
+                </div>
+                <center><img class="imagen-alldo" src="AppTema/imagenes/menu/AllDoHealthy.png"  width="100" /></center>
+            </nav>
+
+            <div id="page-wrapper" class="white-bg">
+
+                <div class="d-flex align-items-center justify-content-between border-bottom no-padding no-gutters">
+                    <div class="col-4 col-sm-9">
+                        <nav class="navbar navbar-static-top" role="navigation" style="margin-bottom: 0">
+
+                            <div class="navbar-header">
+                                <a class="navbar-minimalize minimalize-styl-2 btn boton_menu" href="#"><i class="fa fa-bars"></i></a>
+
+                            </div>
+                            <div class="col iconModulo">
+                                <div class="titulo_modulo d-flex justify-content-around align-items-center">
+
+                                    <asp:Image ID="ImgModulo" runat="server" Width="50" />
+                                    <h3 class="ml-2">
+                                        <asp:Label ID="lblTituloModulo" runat="server" Text=""></asp:Label></h3>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+
+                    <div class="col-6 col-sm-3">
+                        <ul class="justify-content-center nav navbar-top-links navbar-right">
+                            <li class="col-sm-2 d-flex justify-content-center p-0 avatarWeb">
+                                <div class='circular'>
+                                    <asp:PlaceHolder ID="PhImgUsuario" runat="server"></asp:PlaceHolder>
+                                </div>
+                            </li>
+                            <li class="col-sm-9 d-flex flex-column justify-content-center align-items-center align-items-sm-start">
+                                <asp:Label ID="lblNombreUsuario" runat="server" Text=""></asp:Label>
+                                <asp:Label CssClass="d-none d-sm-block" ID="lblRolUsuario" runat="server" Text=""></asp:Label>
+
+
+                                <asp:PlaceHolder ID="CentrosDeTrabajoMenu" runat="server"></asp:PlaceHolder>
+
+                                <asp:LinkButton ID="LnkCerrarSesion" runat="server" OnClick="LnkCerrarSesion_Click">Cerrar sesión</asp:LinkButton>
+                            </li>
+                            <div class="col-sm-1"></div>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="container-fluid p-0">
+                    <div class="contenido-ventana">
+                        <div class="col-md-12 no-padding white-bg">
+                            <div class="col-md-9 d-flex flex-column no-padding">
+                                <header id="site-header">
+                                    <div class="menu-button">Menú</div>
+                                    <nav>
+                                        <ul data-breakpoint="800" class="flexnav">
+                                            <asp:PlaceHolder ID="PhAcciones" runat="server"></asp:PlaceHolder>
+                                        </ul>
+                                    </nav>
+                                </header>
+
+
+                                <div class="container titulos_header">
+                                    <a>INICIO > </a>
+                                    <a>MÓDULO
+                                <asp:Label ID="lblModulo" runat="server" Text=""></asp:Label>
+
+                                    </a>
+                                    <a>
+                                        <asp:Label ID="lblSubModuloPadre" runat="server" Text=""></asp:Label></a>
+                                    <a>>
+                                        <asp:Label ID="lblSubModulo" runat="server" Text=""></asp:Label></a>
+                                    <a>>
+                                        <asp:Label ID="Modulo" runat="server" Text=""></asp:Label></a>
+
+                                </div>
+                                <div class="col-md-5 no-padding">
+                                </div>
+                            </div>
+                            <div class="col-md-12 no-padding">
+                                <div class="no-padding">
+                                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                                    </asp:ContentPlaceHolder>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="avisointerior">
+                <span onclick="muestraAvisoEmpresa();" style="cursor: pointer;" class="aviso_color">Aviso de privacidad</span>
+            </div>
+            <div id="pnlDocsComplementarios" style="display: none;">
+                <div class="proteccion"></div>
+                <div class="modalPrevenir">
+                    <div class="modalPrevenirContainer" id="contenedorVistaPreviaDocs"></div>
+                </div>
+            </div>
+
+            <!-- Contenedor de modales -->
+            <div id="contenedorModales"></div>
+            <!-- Contenedor de modales -->
+        </div>
+    </form>
+    <script src="AppTema/js/plugins/popper.min.js"></script>
+    <script src="AppTema/bootstrap/js/bootstrap.min.js"></script>
+    <script src="AppTema/js/plugins/metisMenu/jquery.metisMenu.js"></script>
+    <script src="AppTema/js/plugins/slimscroll/jquery.slimscroll.min.js"></script>
+    <script src="AppTema/js/navAdmin.js"></script>
+    <script src="AppTema/js/plugins/slimscroll/jquery.slimscroll.min.js"></script>
+    <script src="AppTema/tabs/js/easyResponsiveTabs.js"></script>
+    <script src="AppTema/menu/js/jquery.flexnav.js" type="text/javascript"></script>
+    <script src="AppTema/js/DataTables/DataTables-1.10.18/js/jquery.dataTables.min.js"></script>
+    <script src="AppTema/bootstrap/js/bootstrap-treeview.min.js"></script>
+
+    <!--fecha-->
+    <script src="AppTema/bootstrap/js/bootstrap-datetimepicker.min.js"></script>
+    <script src="AppTema/bootstrap/js/bootstrap-datetimepicker.pt-BR.js"></script>
+    <script src="AppTema/bootstrap/js/bootstrap-treeview.min.js"></script>
+    <%-- Funciones de negocio --%>
+    <script src="AppTema/js/funcionesAjax.js"></script>
+    <script src="AppTema/js/funcionAvisoPrivacidad.js"></script>
+    <script src="AppTema/js/funcionesMaster.js"></script>
+    <script src="AppTema/js/funcionesGenerales.js"></script>
+    <script src="AppTema/js/jquery-mask.v1.14.15.js"></script>
+    <script src="AppTema/js/tabs-historia.js"></script>
+    <script src="AppTema/js/jquery.knob.js"></script>
+    <script src="AppTema/js/jquery.ui.widget.js"></script>
+    <script src="AppTema/js/jquery.iframe-transport.js"></script>
+    <script src="AppTema/js/jquery.fileupload.js"></script>
+</body>
+</html>

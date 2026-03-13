@@ -1,0 +1,114 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('../fonts/icomoon.eot?jxe26f');
+  src:  url('../fonts/icomoon.eot?jxe26f#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?jxe26f') format('truetype'),
+    url('../fonts/icomoon.woff?jxe26f') format('woff'),
+    url('../fonts/icomoon.svg?jxe26f#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-icon_fam:before {
+  content: "\e90d";
+
+}
+.icon-icon_con:before {
+  content: "\e90a";
+
+}
+.icon-icon_entre_res:before {
+  content: "\e90b";
+
+}
+.icon-icon_explo:before {
+  content: "\e90c";
+ 
+}
+.icon-icon_fis:before {
+  content: "\e90e";
+
+}
+.icon-icon_id:before {
+  content: "\e90f";
+ /* color: #777;*/
+}
+.icon-icon_inca:before {
+  content: "\e910";
+
+}
+.icon-icon_lab:before {
+  content: "\e911";
+
+}
+.icon-icon_medicas:before {
+  content: "\e912";
+  
+}
+.icon-icon_per:before {
+  content: "\e913";
+
+}
+.icon-icon_res:before {
+  content: "\e914";
+
+}
+.icon-icon_sig:before {
+  content: "\e915";
+ 
+}
+.icon-icon_med:before {
+  content: "\e900";
+  
+}
+.icon-icon_cal:before {
+  content: "\e901";
+  
+}
+.icon-icon_cat:before {
+  content: "\e902";
+  
+}
+.icon-icon_em:before {
+  content: "\e903";
+  
+}
+.icon-icon_emp:before {
+  content: "\e905";
+  
+}
+.icon-icon_fisico:before {
+  content: "\e906";
+  
+}
+.icon-icon_nutri:before {
+  content: "\e907";
+  
+}
+.icon-icon_rep:before {
+  content: "\e908";
+  
+}
+.icon-icon_seg:before {
+  content: "\e909";
+  
+}
+.icon-icon1:before {
+  content: "\e904";
+  
+}

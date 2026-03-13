@@ -1,0 +1,1365 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props')" />
+  <Import Project="..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props" Condition="Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A725AB27-D1D0-4FAA-8027-377BF2785B53}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ADHAdmin</RootNamespace>
+    <AssemblyName>ADHAdmin</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TypeScriptToolsVersion>1.8</TypeScriptToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit">
+      <HintPath>..\packages\DLLs\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="AntiXssLibrary">
+      <HintPath>..\packages\DLLs\AntiXssLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=4.5.3.1, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.4.5.3.1\lib\net40\EPPlus.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="ExcelDataReader, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.3.6.0\lib\net45\ExcelDataReader.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="ExcelDataReader.DataSet, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.DataSet.3.6.0\lib\net35\ExcelDataReader.DataSet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="FubarCoder.RestSharp.Portable.Core">
+      <HintPath>..\packages\FubarCoder.RestSharp.Portable.Core.4.0.8\lib\net45\FubarCoder.RestSharp.Portable.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="FubarCoder.RestSharp.Portable.HttpClient">
+      <HintPath>..\packages\FubarCoder.RestSharp.Portable.HttpClient.4.0.8\lib\net45\FubarCoder.RestSharp.Portable.HttpClient.dll</HintPath>
+    </Reference>
+    <Reference Include="IronPdf, Version=2020.0.1.24570, Culture=neutral, PublicKeyToken=94e1c31412563c75, processorArchitecture=MSIL">
+      <HintPath>..\packages\IronPdf.2020.1.0\lib\net40\IronPdf.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="IronPdf.Assets.Rendering.Windows, Version=16.0.0.0, Culture=neutral, PublicKeyToken=94e1c31412563c75, processorArchitecture=MSIL">
+      <HintPath>..\packages\Iron.Assets.Rendering.Windows.16.0.0\lib\net40\IronPdf.Assets.Rendering.Windows.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>..\packages\DLLs\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.Agent.Intercept, Version=1.2.0.1011, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Agent.Intercept.1.2.0\lib\net45\Microsoft.AI.Agent.Intercept.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.DependencyCollector, Version=1.2.3.246, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.DependencyCollector.1.2.3\lib\net45\Microsoft.AI.DependencyCollector.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.PerfCounterCollector, Version=1.2.3.246, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.1.2.3\lib\net45\Microsoft.AI.PerfCounterCollector.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.ServerTelemetryChannel, Version=1.2.3.246, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.1.2.3\lib\net45\Microsoft.AI.ServerTelemetryChannel.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.Web, Version=1.2.3.246, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Web.1.2.3\lib\net45\Microsoft.AI.Web.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.WindowsServer, Version=1.2.3.246, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.1.2.3\lib\net45\Microsoft.AI.WindowsServer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ApplicationInsights, Version=1.2.3.490, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.1.2.3\lib\net45\Microsoft.ApplicationInsights.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Excel">
+      <HintPath>..\..\..\..\..\..\..\DDLs\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms">
+      <HintPath>..\..\..\..\..\..\..\DDLs\Microsoft.ReportViewer.WebForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms">
+      <HintPath>..\..\..\..\..\..\..\DDLs\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="Select.HtmlToPdf, Version=18.4.0.0, Culture=neutral, PublicKeyToken=e0ae9f6e27a97018, processorArchitecture=MSIL">
+      <HintPath>..\packages\Select.HtmlToPdf.18.4.0\lib\net40\Select.HtmlToPdf.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="sib_api_v3_sdk">
+      <HintPath>..\packages\sib_api_v3_sdk.3.1.0\lib\netstandard2.0\sib_api_v3_sdk.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AppTema\bootstrap\css\bootstrap-datetimepicker.min.css" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-treeview.min.css" />
+    <Content Include="AppTema\bootstrap\css\bootstrap.css" />
+    <Content Include="AppTema\bootstrap\css\bootstrap.min.css" />
+    <Content Include="AppTema\bootstrap\js\bootstrap-datetimepicker.min.js" />
+    <Content Include="AppTema\bootstrap\js\bootstrap-datetimepicker.pt-BR.js" />
+    <Content Include="AppTema\bootstrap\js\bootstrap-treeview.min.js" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.bundle.js" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.js" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.min.js" />
+    <Content Include="AppTema\Comunicado\actualizacionPlataforma.jpg" />
+    <Content Include="AppTema\Comunicado\Restablecido.png" />
+    <Content Include="AppTema\Comunicado\soporteFemsa-05.jpg" />
+    <Content Include="AppTema\css\animate.css" />
+    <Content Include="AppTema\css\bootstrap.min.css" />
+    <Content Include="AppTema\css\defaultpage.css" />
+    <Content Include="AppTema\css\EstiloParaMayusculas.css" />
+    <Content Include="AppTema\css\estilos-y.css" />
+    <Content Include="AppTema\css\leafbox.css" />
+    <Content Include="AppTema\css\panel-styles.css" />
+    <Content Include="AppTema\css\panel.css" />
+    <Content Include="AppTema\css\responsivo-y.css" />
+    <Content Include="AppTema\css\style-general.css" />
+    <Content Include="AppTema\css\style-migracion.css" />
+    <Content Include="AppTema\css\style.css" />
+    <Content Include="AppTema\css\estilos-yrx.css" />
+    <Content Include="AppTema\css\mediaq-yrx.css" />
+    <Content Include="AppTema\css\styleHistoria.css" />
+    <Content Include="AppTema\css\timeline.css" />
+    <Content Include="AppTema\css\varColor.css" />
+    <Content Include="AppTema\font-awesome\css\font-awesome.css" />
+    <Content Include="AppTema\font-awesome\css\iconos-nom-035.css" />
+    <Content Include="AppTema\font-awesome\css\iconos.css" />
+    <Content Include="AppTema\font-awesome\fonts\ADH.svg" />
+    <Content Include="AppTema\font-awesome\fonts\fontawesome-webfont.svg" />
+    <Content Include="AppTema\font-awesome\fonts\icomoon.svg" />
+    <Content Include="AppTema\font-awesome\fonts\ionicons.svg" />
+    <Content Include="AppTema\font\panel.svg" />
+    <Content Include="AppTema\font\sample.css" />
+    <Content Include="AppTema\font\sample.html" />
+    <Content Include="AppTema\gif\coca-cola.gif" />
+    <Content Include="AppTema\imagenes\ADH.png" />
+    <Content Include="AppTema\imagenes\banner\back.png" />
+    <Content Include="AppTema\imagenes\banner\backr.png" />
+    <Content Include="AppTema\imagenes\banner\header-b1.png" />
+    <Content Include="AppTema\imagenes\banner\header-bg.png" />
+    <Content Include="AppTema\imagenes\banner\header-m.jpg" />
+    <Content Include="AppTema\imagenes\banner\Login_FEMSA.png" />
+    <Content Include="AppTema\imagenes\banner\logotipo.png" />
+    <Content Include="AppTema\imagenes\banner\logo_adh.png" />
+    <Content Include="AppTema\imagenes\banner\proxima_consulta.jpg" />
+    <Content Include="AppTema\imagenes\Correos\header.jpg" />
+    <Content Include="AppTema\imagenes\Correos\Nom035\footer.jpg" />
+    <Content Include="AppTema\imagenes\Correos\Nom035\header.jpg" />
+    <Content Include="AppTema\imagenes\Correos\RecuperacionContrasena\encabezado.png" />
+    <Content Include="AppTema\imagenes\Correos\RecuperacionContrasena\footer.png" />
+    <Content Include="AppTema\imagenes\GeneracionPDF\icon-cancelar.png" />
+    <Content Include="AppTema\imagenes\GeneracionPDF\linea.png" />
+    <Content Include="AppTema\imagenes\GeneracionPDF\LogoPorUnaVidaSaludable.png" />
+    <Content Include="AppTema\imagenes\GeneracionPDF\seleccion.png" />
+    <Content Include="AppTema\imagenes\GeneracionPDF\tache.png" />
+    <Content Include="AppTema\imagenes\HistoriaClinica\icons.png" />
+    <Content Include="AppTema\imagenes\icon-alerta.png" />
+    <Content Include="AppTema\imagenes\icon-borrar.png" />
+    <Content Include="AppTema\imagenes\icon-cancelar.png" />
+    <Content Include="AppTema\imagenes\icon-consulta.png" />
+    <Content Include="AppTema\imagenes\icon-editar.png" />
+    <Content Include="AppTema\imagenes\icon-evidencia.png" />
+    <Content Include="AppTema\imagenes\icon-material.png" />
+    <Content Include="AppTema\imagenes\icon-ok_2.png" />
+    <Content Include="AppTema\imagenes\iconoNoPaciente.png" />
+    <Content Include="AppTema\imagenes\imgSocios\img-no-user.jpg" />
+    <Content Include="AppTema\imagenes\menu\AllDoHealthy.png" />
+    <Content Include="AppTema\imagenes\menu\faviconADH.ico" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloAdministrador.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloAyuda.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloBuzon.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloCalendario.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloCatalogos.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloEmpleados.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloEmpresas.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloFisico.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloLicenciamiento.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloMedico.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloNom035.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloNotificaciones.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloNutricion.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloReportes.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloSeguridad.png" />
+    <Content Include="AppTema\imagenes\menu\icon_TituloTrabajador.png" />
+    <Content Include="AppTema\imagenes\menu\img-no-user.jpg" />
+    <Content Include="AppTema\imagenes\menu\logotipo.png" />
+    <Content Include="AppTema\imagenes\menu\medico.png" />
+    <Content Include="AppTema\imagenes\menu\vidasaludable.png" />
+    <Content Include="AppTema\imagenes\nivelesDeRisesgo.png" />
+    <Content Include="AppTema\imagenes\panelGeneral\1212.png" />
+    <Content Include="AppTema\imagenes\panelGeneral\1212121.png" />
+    <Content Include="AppTema\imagenes\panelGeneral\boy.svg" />
+    <Content Include="AppTema\imagenes\panelGeneral\correct.svg" />
+    <Content Include="AppTema\imagenes\panelGeneral\download.svg" />
+    <Content Include="AppTema\imagenes\panelGeneral\man.svg" />
+    <Content Include="AppTema\imagenes\panelGeneral\person.svg" />
+    <Content Include="AppTema\imagenes\panelGeneral\poligono.svg" />
+    <Content Include="AppTema\imagenes\panelGeneral\poligonoOrange.png" />
+    <Content Include="AppTema\imagenes\panelGeneral\woman.svg" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\alto.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\AltoEstres.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\bajo.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\bajoEstres.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\EstresIntermedio.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\fondoGris.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\intermedio.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\linea_PDF_.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\linea_PDF_Header.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\linea_Vertical-punteada.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\linea_Vertical.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\logoFemsa.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\moderadoEstres.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\Obesidad.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\pesoBajo.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\PesoNormal.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\Resultado_Alto.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\Resultado_Bajo.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\Resultado_Intermedio.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\riesgoAlto.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\RiesgoBajo.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\RiesgoIntermedio.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\Sobrepeso.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\TituloEscaladeEstres.png" />
+    <Content Include="AppTema\imagenes\PDFEstiloVida\TituloEstiloVida.png" />
+    <Content Include="AppTema\imagenes\rectanguloAzul.png" />
+    <Content Include="AppTema\imagenes\rectanguloNaranja.png" />
+    <Content Include="AppTema\imagenes\ReporteEjecutivoATS.png" />
+    <Content Include="AppTema\imagenes\ReporteEjecutivoCategoriaDominios.png" />
+    <Content Include="AppTema\imagenes\ReporteEjecutivoDominios.png" />
+    <Content Include="AppTema\imagenes\ReporteEjecutivoFRPEO.png" />
+    <Content Include="AppTema\imagenes\ReporteEjecutivoNivelesRiesgo.png" />
+    <Content Include="AppTema\images\ADH.png" />
+    <Content Include="AppTema\images\ADH.svg" />
+    <Content Include="AppTema\images\agregar.png" />
+    <Content Include="AppTema\images\alto.png" />
+    <Content Include="AppTema\images\baja.png" />
+    <Content Include="AppTema\images\bg-inicio.png" />
+    <Content Include="AppTema\images\boss.png" />
+    <Content Include="AppTema\images\clip.svg" />
+    <Content Include="AppTema\images\descargapdf.png" />
+    <Content Include="AppTema\images\details_close.png" />
+    <Content Include="AppTema\images\details_open.png" />
+    <Content Include="AppTema\images\evidencias.svg" />
+    <Content Include="AppTema\images\femenino.svg" />
+    <Content Include="AppTema\images\grupal.png" />
+    <Content Include="AppTema\images\grupales.png" />
+    <Content Include="AppTema\images\ico-administrador.svg" />
+    <Content Include="AppTema\images\ico-calendario.svg" />
+    <Content Include="AppTema\images\ico-catalogos.svg" />
+    <Content Include="AppTema\images\ico-centro-notificaciones.svg" />
+    <Content Include="AppTema\images\ico-comedor.png" />
+    <Content Include="AppTema\images\ico-empresaDefault.png" />
+    <Content Include="AppTema\images\ico-empresas.svg" />
+    <Content Include="AppTema\images\ico-fisico.svg" />
+    <Content Include="AppTema\images\ico-header.svg" />
+    <Content Include="AppTema\images\ico-licenciamiento.svg" />
+    <Content Include="AppTema\images\ico-medico.svg" />
+    <Content Include="AppTema\images\ico-nom.svg" />
+    <Content Include="AppTema\images\ico-nutricion.svg" />
+    <Content Include="AppTema\images\ico-proveedores.svg" />
+    <Content Include="AppTema\images\ico-reportes.svg" />
+    <Content Include="AppTema\images\ico-seguridad.svg" />
+    <Content Include="AppTema\images\ico-socios.svg" />
+    <Content Include="AppTema\images\ico-staff.svg" />
+    <Content Include="AppTema\images\ico-trabajador.svg" />
+    <Content Include="AppTema\images\icon-aceptar.png" />
+    <Content Include="AppTema\images\icon-alerta.png" />
+    <Content Include="AppTema\images\icon-alerta80.png" />
+    <Content Include="AppTema\images\icon-borrar.png" />
+    <Content Include="AppTema\images\icon-cancelar.png" />
+    <Content Include="AppTema\images\icon-cargando.png" />
+    <Content Include="AppTema\images\icon-cargando80.png" />
+    <Content Include="AppTema\images\icon-consulta-arch.png" />
+    <Content Include="AppTema\images\icon-consulta.png" />
+    <Content Include="AppTema\images\icon-editar.png" />
+    <Content Include="AppTema\images\icon-empleado.png" />
+    <Content Include="AppTema\images\icon-grupal.svg" />
+    <Content Include="AppTema\images\icon-licenciamiento.svg" />
+    <Content Include="AppTema\images\icon-ok.png" />
+    <Content Include="AppTema\images\icon-ok80.png" />
+    <Content Include="AppTema\images\icon-personal.svg" />
+    <Content Include="AppTema\images\icono_adjuntar.svg" />
+    <Content Include="AppTema\images\icono_descarga.svg" />
+    <Content Include="AppTema\images\icon_adjuntar.png" />
+    <Content Include="AppTema\images\icon_descargar.png" />
+    <Content Include="AppTema\images\icon_enviar.png" />
+    <Content Include="AppTema\images\image-colaborador-acciones.png" />
+    <Content Include="AppTema\images\img-01-empresas.jpg" />
+    <Content Include="AppTema\images\img-02-colaborador.jpg" />
+    <Content Include="AppTema\images\img-03-nutricion.jpg" />
+    <Content Include="AppTema\images\img-04-medico.jpg" />
+    <Content Include="AppTema\images\img-05-fisico.jpg" />
+    <Content Include="AppTema\images\img-06-staff.jpg" />
+    <Content Include="AppTema\images\img-07-proveedores.jpg" />
+    <Content Include="AppTema\images\img-08-calendario.jpg" />
+    <Content Include="AppTema\images\img-09-seguridad.jpg" />
+    <Content Include="AppTema\images\img-10-catalogos.jpg" />
+    <Content Include="AppTema\images\img-11-reportes.jpg" />
+    <Content Include="AppTema\images\img-12-comedor.jpg" />
+    <Content Include="AppTema\images\img-13-personal.png" />
+    <Content Include="AppTema\images\img-14-licenciamiento.png" />
+    <Content Include="AppTema\images\img_error.jpg" />
+    <Content Include="AppTema\images\inicial.svg" />
+    <Content Include="AppTema\images\intermedio.png" />
+    <Content Include="AppTema\images\jefes-1.png" />
+    <Content Include="AppTema\images\jefes.png" />
+    <Content Include="AppTema\images\logo.jpg" />
+    <Content Include="AppTema\images\logoInssoft.jpg" />
+    <Content Include="AppTema\images\logo_adh.png" />
+    <Content Include="AppTema\images\maculino.svg" />
+    <Content Include="AppTema\images\menu-bg_modulos.jpg" />
+    <Content Include="AppTema\images\minilogo.png" />
+    <Content Include="AppTema\images\persona.png" />
+    <Content Include="AppTema\images\personal.png" />
+    <Content Include="AppTema\images\personas1.png" />
+    <Content Include="AppTema\images\reporteIndicadoresEvaluacion.jpg" />
+    <Content Include="AppTema\images\ReporteMediciones.jpg" />
+    <Content Include="AppTema\images\ReporteMedicoHeader.jpg" />
+    <Content Include="AppTema\images\ReporteMedicoPrimariaHeader.jpg" />
+    <Content Include="AppTema\images\retosNoCreados.png" />
+    <Content Include="AppTema\images\seleccionarDatos.jpg" />
+    <Content Include="AppTema\images\sinInformacion.jpg" />
+    <Content Include="AppTema\images\sinRegistrosAlmacenados.png" />
+    <Content Include="AppTema\images\subir.svg" />
+    <Content Include="AppTema\images\subsecuentes.svg" />
+    <Content Include="AppTema\images\trabajador-1.png" />
+    <Content Include="AppTema\images\trabajador.png" />
+    <Content Include="AppTema\images\union.png" />
+    <Content Include="AppTema\js\base64.js" />
+    <Content Include="AppTema\js\Charts\loader.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.bootstrap.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.bootstrap.min.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.bootstrap4.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.bootstrap4.min.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.foundation.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.foundation.min.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.jqueryui.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.jqueryui.min.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.semanticui.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\dataTables.semanticui.min.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\jquery.dataTables.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\css\jquery.dataTables.min.css" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\images\sort_asc.png" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\images\sort_asc_disabled.png" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\images\sort_both.png" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\images\sort_desc.png" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\images\sort_desc_disabled.png" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.bootstrap.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.bootstrap.min.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.bootstrap4.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.bootstrap4.min.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.foundation.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.foundation.min.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.jqueryui.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.jqueryui.min.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.semanticui.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\dataTables.semanticui.min.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\jquery.dataTables.js" />
+    <Content Include="AppTema\js\DataTables\DataTables-1.10.18\js\jquery.dataTables.min.js" />
+    <Content Include="AppTema\js\DataTables\datatables.css" />
+    <Content Include="AppTema\js\DataTables\datatables.js" />
+    <Content Include="AppTema\js\DataTables\datatables.min.css" />
+    <Content Include="AppTema\js\DataTables\datatables.min.js" />
+    <Content Include="AppTema\js\daterangerpicker.js" />
+    <Content Include="AppTema\js\field.js" />
+    <Content Include="AppTema\js\fieldRiesgo.js" />
+    <Content Include="AppTema\js\fieldRiesgoTrabajo.js" />
+    <Content Include="AppTema\js\funcionAvisoPrivacidad.js" />
+    <Content Include="AppTema\js\funcionesAccesos.js" />
+    <Content Include="AppTema\js\funcionesActividadesDeportivas.js" />
+    <Content Include="AppTema\js\funcionesAjax.js" />
+    <Content Include="AppTema\js\funcionesAnalisis.js" />
+    <Content Include="AppTema\js\funcionesAntecedentes.js" />
+    <Content Include="AppTema\js\funcionesAyuda.js" />
+    <Content Include="AppTema\js\funcionesBuzonDeQuejas.js" />
+    <Content Include="AppTema\js\funcionesCargaMasiva.js" />
+    <Content Include="AppTema\js\funcionesCargasMasivas.js" />
+    <Content Include="AppTema\js\funcionesCarpetaDigital.js" />
+    <Content Include="AppTema\js\funcionesCentroDeNotificaciones.js" />
+    <Content Include="AppTema\js\funcionesCentroDeTrabajo.js" />
+    <Content Include="AppTema\js\funcionesConsultaNutricional.js" />
+    <Content Include="AppTema\js\funcionesContadorPasos.js" />
+    <Content Include="AppTema\js\funcionesCuestionarios.js" />
+    <Content Include="AppTema\js\funcionesEmpresas.js" />
+    <Content Include="AppTema\js\funcionesEscalaEstres.js" />
+    <Content Include="AppTema\js\funcionesEstiloVida.js" />
+    <Content Include="AppTema\js\funcionesGenerales.js" />
+    <Content Include="AppTema\js\funcionesHistoriaClinica.js" />
+    <Content Include="AppTema\js\funcionesIdentificacion.js" />
+    <Content Include="AppTema\js\funcionesLicenciamiento.js" />
+    <Content Include="AppTema\js\funcionesLogin.js" />
+    <Content Include="AppTema\js\funcionesMaster.js" />
+    <Content Include="AppTema\js\funcionesMediciones.js" />
+    <Content Include="AppTema\js\funcionesNotaEvolucion.js" />
+    <Content Include="AppTema\js\funcionesPanelGeneral.js" />
+    <Content Include="AppTema\js\funcionesPersonalEmpresa.js" />
+    <Content Include="AppTema\js\funcionesPiramideOrg.js" />
+    <Content Include="AppTema\js\funcionesPlanDeAccion.js" />
+    <Content Include="AppTema\js\funcionesPlanesNutricionales.js" />
+    <Content Include="AppTema\js\funcionesPoliticas.js" />
+    <Content Include="AppTema\js\funcionesPrevencion.js" />
+    <Content Include="AppTema\js\funcionesReporteAtencionMedicaPrimaria.js" />
+    <Content Include="AppTema\js\FuncionesReporteEvalMedicaCandidatos.js" />
+    <Content Include="AppTema\js\funcionesReporteIndicadores.js" />
+    <Content Include="AppTema\js\funcionesReporteMediciones.js" />
+    <Content Include="AppTema\js\funcionesReportes.js" />
+    <Content Include="AppTema\js\funcionesSubEmpresa.js" />
+    <Content Include="AppTema\js\funcionesUsuarios.js" />
+    <Content Include="AppTema\js\jquery-3.3.1.min.js" />
+    <Content Include="AppTema\js\jquery-mask.v1.14.15.js" />
+    <Content Include="AppTema\js\jquery.fileupload.js" />
+    <Content Include="AppTema\js\jquery.iframe-transport.js" />
+    <Content Include="AppTema\js\jquery.knob.js" />
+    <Content Include="AppTema\js\jquery.ui.datepicker-es.js" />
+    <Content Include="AppTema\js\jquery.ui.widget.js" />
+    <Content Include="AppTema\js\JsPDF\jspdf.min.js" />
+    <Content Include="AppTema\js\navAdmin.js" />
+    <Content Include="AppTema\js\planFisico.js" />
+    <Content Include="AppTema\js\plugins\html2pdf\html2pdf.bundle.min.js" />
+    <Content Include="AppTema\js\plugins\jquery.slimscroll.min.js" />
+    <Content Include="AppTema\js\plugins\metisMenu\jquery.metisMenu.js" />
+    <Content Include="AppTema\js\plugins\popper.min.js" />
+    <Content Include="AppTema\js\plugins\popper.min.js.map" />
+    <Content Include="AppTema\js\plugins\slimscroll\jquery.slimscroll.min.js" />
+    <Content Include="AppTema\js\RangoFecha\css\daterangepicker.css" />
+    <Content Include="AppTema\js\RangoFecha\js\daterangerpicker.js" />
+    <Content Include="AppTema\js\RangoFecha\js\jquery.min.js" />
+    <Content Include="AppTema\js\RangoFecha\js\moment.min.js" />
+    <Content Include="AppTema\js\tabs-historia.js" />
+    <Content Include="AppTema\js\tabsNextHistoria.js" />
+    <Content Include="AppTema\menu\css\flexnav.css" />
+    <Content Include="AppTema\menu\js\jquery.flexnav.js" />
+    <Content Include="AppTema\tabs\css\easy-responsive-tabs.css" />
+    <Content Include="AppTema\tabs\css\jquery.slimscroll.min.js" />
+    <Content Include="AppTema\tabs\js\easyResponsiveTabs.js" />
+    <Content Include="AppTema\tabs\js\jquery-1.9.1.min.js" />
+    <Content Include="bootstrap-treeview.min.css" />
+    <Content Include="bootstrap-treeview.min.js" />
+    <Content Include="Error\css\estilos.css" />
+    <Content Include="Error\Forbidden.aspx" />
+    <Content Include="Error\GeneralError.aspx" />
+    <Content Include="Error\imagenes\error403.png" />
+    <Content Include="Error\imagenes\error404.png" />
+    <Content Include="Error\imagenes\error500.png" />
+    <Content Include="Error\imagenes\paginaNoEncontrada.png" />
+    <Content Include="Error\InternalError.aspx" />
+    <Content Include="Error\PageNotFound.aspx" />
+    <Content Include="imagenes\error403.png" />
+    <Content Include="imagenes\error404.png" />
+    <Content Include="imagenes\error500.png" />
+    <Content Include="imagenes\paginaNoEncontrada.png" />
+    <Content Include="Servicios\LoginService.asmx" />
+    <Content Include="packages.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="ApplicationInsights.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="MasterADH.Master" />
+    <Content Include="Servicios\MasterService.asmx" />
+    <Content Include="Servicios\ServiceActividadesDeportivas.asmx" />
+    <Content Include="Servicios\ServiceAnalisis.asmx" />
+    <Content Include="Servicios\ServiceAntecedentes.asmx" />
+    <Content Include="Servicios\ServiceAutoComplete.asmx" />
+    <Content Include="Servicios\ServiceAyuda.asmx" />
+    <Content Include="Servicios\ServiceBuzonQuejas.asmx" />
+    <Content Include="Servicios\ServiceCargaMasivaCT.asmx" />
+    <Content Include="Servicios\ServiceCargaMasiva.asmx" />
+    <Content Include="Servicios\ServiceCargaMasivaEmpresas.asmx" />
+    <Content Include="Servicios\ServiceCarpetaDigital.asmx" />
+    <Content Include="Servicios\ServiceCatNom035.asmx" />
+    <Content Include="Servicios\ServiceCentroDeNotificaciones.asmx" />
+    <Content Include="Servicios\ServiceCentroDeTrabajo.asmx" />
+    <Content Include="Servicios\ServiceConsultaNutricional.asmx" />
+    <Content Include="Servicios\ServiceContadorPasos.asmx" />
+    <Content Include="Servicios\ServiceEmpresas.asmx" />
+    <Content Include="Servicios\ServiceEscalaEstres.asmx" />
+    <Content Include="Servicios\ServiceEstiloDeVida.asmx" />
+    <Content Include="Servicios\ServiceHistoriaClinica.asmx" />
+    <Content Include="Servicios\ServiceIdentificacion.asmx" />
+    <Content Include="Servicios\ServiceLicenciamiento.asmx" />
+    <Content Include="Servicios\ServiceMediciones.asmx" />
+    <Content Include="Servicios\ServiceNom035.asmx" />
+    <Content Include="Servicios\ServiceNotaEvolucion.asmx" />
+    <Content Include="Servicios\ServicePanelColaborador.asmx" />
+    <Content Include="Servicios\ServicePanelGeneral.asmx" />
+    <Content Include="Servicios\ServicePersonalEmpresa.asmx" />
+    <Content Include="Servicios\ServicePiramideOrg.asmx" />
+    <Content Include="Servicios\ServicePlanDeAccion.asmx" />
+    <Content Include="Servicios\ServicePlanesNutricionales.asmx" />
+    <Content Include="Servicios\ServicePlanFisico.asmx" />
+    <Content Include="Servicios\ServicePoliticas.asmx" />
+    <Content Include="Servicios\ServicePrevencion.asmx" />
+    <Content Include="Servicios\ServiceReporteAtencionMedicaPrimaria.asmx" />
+    <Content Include="Servicios\ServiceReporteEvalMedicaCandidatos.asmx" />
+    <Content Include="Servicios\ServiceReporteIndicadores.asmx" />
+    <Content Include="Servicios\ServiceReportes.asmx" />
+    <Content Include="Servicios\ServiceSubEmpresa.asmx" />
+    <Content Include="Servicios\ServiceUsuarios.asmx" />
+    <Content Include="Servicios\ServicioReporteMediciones.asmx" />
+    <Content Include="skin-config.html" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="WfAccesosADH.aspx" />
+    <Content Include="WfActividadesFisicas.aspx" />
+    <Content Include="WfAnalisis.aspx" />
+    <Content Include="WfAntecedentes.aspx" />
+    <Content Include="WfAyuda.aspx" />
+    <Content Include="WfBusquedaSocio.ascx" />
+    <Content Include="WfBuzonDeQuejas.aspx" />
+    <Content Include="WfCargaMasiva.aspx" />
+    <Content Include="WfCargasMasivas.aspx" />
+    <Content Include="WfCarpetaDigital.aspx" />
+    <Content Include="WfCentroDeNotificaciones.aspx" />
+    <Content Include="WfCentroDeTrabajo.aspx" />
+    <Content Include="WfConsultaNutricional.aspx" />
+    <Content Include="WfContadorPasos.aspx" />
+    <Content Include="WfCuestionarios.aspx" />
+    <Content Include="WfDescargaArchivo.aspx" />
+    <Content Include="WfError500.aspx" />
+    <Content Include="WfEscalaEstres.aspx" />
+    <Content Include="WfEscalaEstresPdf.aspx" />
+    <Content Include="WfEstiloVida.aspx" />
+    <Content Include="WfEstiloVidaPdf.aspx" />
+    <Content Include="WfLicenciamiento.aspx" />
+    <Content Include="WfLoginRedirect.aspx" />
+    <Content Include="WfPlanDeAccion.aspx" />
+    <Content Include="WfReporteEjecutivoCarpetaDigital.aspx" />
+    <Content Include="WfReportePlanDeAccion.aspx" />
+    <Content Include="WfReportesAnalisis.aspx" />
+    <Content Include="WfHistoriaClinica.aspx" />
+    <Content Include="WfHistoriaClinicaArchivo.aspx" />
+    <Content Include="WfHistoriaClinicaPdf.aspx" />
+    <Content Include="WFHistoriasClinicas.aspx" />
+    <Content Include="WfIdentificacion.aspx" />
+    <Content Include="WfImagenes.aspx" />
+    <Content Include="WfLoginSocios.aspx" />
+    <Content Include="WfMediciones.aspx" />
+    <Content Include="WfMenu.aspx" />
+    <Content Include="WfNotaEvolucion.aspx" />
+    <Content Include="WfNotaEvolucionPdf.aspx" />
+    <Content Include="WfPanelGeneral.aspx" />
+    <Content Include="WfPdfSeguimiento.aspx" />
+    <Content Include="WfPersonalEmpresa.aspx" />
+    <Content Include="WfPiramideOrg.aspx" />
+    <Content Include="WfPlanFisico.aspx" />
+    <Content Include="WfPoliticas.aspx" />
+    <Content Include="WfPrevencion.aspx" />
+    <Content Include="WfReporteAtencionMedicaPrimaria.aspx" />
+    <Content Include="WfReporteEvalMedicaCandidatos.aspx" />
+    <Content Include="WfReporteIndicadores.aspx" />
+    <Content Include="WfReporteMediciones.aspx" />
+    <Content Include="WfReportesCargaMasiva.aspx" />
+    <Content Include="WfReportesIdentificacion.aspx" />
+    <Content Include="WfSeguimiento.aspx" />
+    <Content Include="WfSeguimientoPdf.aspx" />
+    <Content Include="WfSubEmpresas.aspx" />
+    <Content Include="WfUsuarios.aspx" />
+    <Content Include="AppTema\font-awesome\fonts\fontawesome-webfont.eot" />
+    <Content Include="AppTema\font-awesome\fonts\fontawesome-webfont.ttf" />
+    <Content Include="AppTema\font-awesome\fonts\fontawesome-webfont.woff" />
+    <Content Include="AppTema\font-awesome\fonts\icomoon.eot" />
+    <Content Include="AppTema\font-awesome\fonts\icomoon.ttf" />
+    <Content Include="AppTema\font-awesome\fonts\icomoon.woff" />
+    <Content Include="AppTema\font-awesome\fonts\ionicons.eot" />
+    <Content Include="AppTema\font-awesome\fonts\ionicons.ttf" />
+    <Content Include="AppTema\font-awesome\fonts\ionicons.woff" />
+    <Content Include="AppTema\font\original_HelveticaNeue-Medium.eot" />
+    <Content Include="AppTema\font\original_HelveticaNeue-Medium.otf" />
+    <Content Include="AppTema\font\original_HelveticaNeue-Medium.ttf" />
+    <Content Include="AppTema\font\original_HelveticaNeue-Medium.woff" />
+    <Content Include="ConsultaMedica\EvolucionMedica 12018-10-26.pdf" />
+    <Content Include="ConsultaMedica\EvolucionMedica 12018-10-27.pdf" />
+    <Content Include="AppTema\font-awesome\fonts\original_HelveticaNeue-Medium.eot" />
+    <Content Include="AppTema\font-awesome\fonts\original_HelveticaNeue-Medium.otf" />
+    <Content Include="AppTema\font-awesome\fonts\original_HelveticaNeue-Medium.ttf" />
+    <Content Include="AppTema\font-awesome\fonts\original_HelveticaNeue-Medium.woff" />
+    <Content Include="ConsultaMedica\ExamenClinicoRiesgoLumbar.pdf" />
+    <Content Include="ConsultaMedica\guiaAnamnesisAparatosSistemas.pdf" />
+    <Content Include="ConsultaMedica\guiaExploracionSistemaMusculoEsqueletico.pdf" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="AppTema\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="AppTema\bootstrap\css\bootstrap.css.map" />
+    <Content Include="AppTema\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.bundle.js.map" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.bundle.min.js.map" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.js.map" />
+    <Content Include="AppTema\bootstrap\js\bootstrap.min.js.map" />
+    <Content Include="AppTema\pdf\nota_evolucion_medica.pdf" />
+    <Content Include="AppTema\font\panel.eot" />
+    <Content Include="AppTema\font\panel.ttf" />
+    <Content Include="AppTema\font\panel.woff" />
+    <Content Include="Models\Reporte_de_examen_médico_de_admisión_modelo.xlsx" />
+    <Content Include="AppTema\Comunicado\Guía_de_usuario_3er_Sprint__FEMSA_Marzo_2019_V03.pdf" />
+    <Content Include="AppTema\font-awesome\fonts\ADH.eot" />
+    <Content Include="AppTema\font-awesome\fonts\ADH.ttf" />
+    <Content Include="AppTema\font-awesome\fonts\ADH.woff" />
+    <Content Include="AppTema\plantillas\ADHe035-CargaMasiva.xlsx" />
+    <Content Include="AppTema\font-awesome\fonts\fontawesome-webfont.woff2" />
+    <Content Include="AppTema\plantillas\ADHe035-CargaMasivaCT.xlsx" />
+    <Content Include="AppTema\plantillas\ADHe035-CargaMasivaEmpresas.xlsx" />
+    <Content Include="AppTema\plantillas\ADHe035-CargaMasivaCorp.xlsx" />
+    <None Include="Properties\PublishProfiles\Deploy.pubxml" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <Content Include="log4net.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Global.asax" />
+    <Content Include="WfEmpresas.aspx" />
+    <Content Include="WfLogin.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Error\Forbidden.aspx.cs">
+      <DependentUpon>Forbidden.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error\Forbidden.aspx.designer.cs">
+      <DependentUpon>Forbidden.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error\GeneralError.aspx.cs">
+      <DependentUpon>GeneralError.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error\GeneralError.aspx.designer.cs">
+      <DependentUpon>GeneralError.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error\InternalError.aspx.cs">
+      <DependentUpon>InternalError.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error\InternalError.aspx.designer.cs">
+      <DependentUpon>InternalError.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error\PageNotFound.aspx.cs">
+      <DependentUpon>PageNotFound.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error\PageNotFound.aspx.designer.cs">
+      <DependentUpon>PageNotFound.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="LlenaControles.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Servicios\LoginService.asmx.cs">
+      <DependentUpon>LoginService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MasterADH.Master.cs">
+      <DependentUpon>MasterADH.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterADH.Master.designer.cs">
+      <DependentUpon>MasterADH.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Servicios\MasterService.asmx.cs">
+      <DependentUpon>MasterService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceActividadesDeportivas.asmx.cs">
+      <DependentUpon>ServiceActividadesDeportivas.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceAnalisis.asmx.cs">
+      <DependentUpon>ServiceAnalisis.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceAntecedentes.asmx.cs">
+      <DependentUpon>ServiceAntecedentes.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceAutoComplete.asmx.cs">
+      <DependentUpon>ServiceAutoComplete.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceAyuda.asmx.cs">
+      <DependentUpon>ServiceAyuda.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceBuzonQuejas.asmx.cs">
+      <DependentUpon>ServiceBuzonQuejas.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceCargaMasivaCT.asmx.cs">
+      <DependentUpon>ServiceCargaMasivaCT.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceCargaMasiva.asmx.cs">
+      <DependentUpon>ServiceCargaMasiva.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceCargaMasivaEmpresas.asmx.cs">
+      <DependentUpon>ServiceCargaMasivaEmpresas.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceCarpetaDigital.asmx.cs">
+      <DependentUpon>ServiceCarpetaDigital.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceCatNom035.asmx.cs">
+      <DependentUpon>ServiceCatNom035.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceCentroDeNotificaciones.asmx.cs">
+      <DependentUpon>ServiceCentroDeNotificaciones.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceCentroDeTrabajo.asmx.cs">
+      <DependentUpon>ServiceCentroDeTrabajo.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceConsultaNutricional.asmx.cs">
+      <DependentUpon>ServiceConsultaNutricional.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceContadorPasos.asmx.cs">
+      <DependentUpon>ServiceContadorPasos.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceEmpresas.asmx.cs">
+      <DependentUpon>ServiceEmpresas.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceEscalaEstres.asmx.cs">
+      <DependentUpon>ServiceEscalaEstres.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceEstiloDeVida.asmx.cs">
+      <DependentUpon>ServiceEstiloDeVida.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceHistoriaClinica.asmx.cs">
+      <DependentUpon>ServiceHistoriaClinica.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceIdentificacion.asmx.cs">
+      <DependentUpon>ServiceIdentificacion.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceLicenciamiento.asmx.cs">
+      <DependentUpon>ServiceLicenciamiento.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceMediciones.asmx.cs">
+      <DependentUpon>ServiceMediciones.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceNom035.asmx.cs">
+      <DependentUpon>ServiceNom035.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceNotaEvolucion.asmx.cs">
+      <DependentUpon>ServiceNotaEvolucion.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePanelColaborador.asmx.cs">
+      <DependentUpon>ServicePanelColaborador.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePanelGeneral.asmx.cs">
+      <DependentUpon>ServicePanelGeneral.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePersonalEmpresa.asmx.cs">
+      <DependentUpon>ServicePersonalEmpresa.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePiramideOrg.asmx.cs">
+      <DependentUpon>ServicePiramideOrg.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePlanDeAccion.asmx.cs">
+      <DependentUpon>ServicePlanDeAccion.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePlanesNutricionales.asmx.cs">
+      <DependentUpon>ServicePlanesNutricionales.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePlanFisico.asmx.cs">
+      <DependentUpon>ServicePlanFisico.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePoliticas.asmx.cs">
+      <DependentUpon>ServicePoliticas.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicePrevencion.asmx.cs">
+      <DependentUpon>ServicePrevencion.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceReporteAtencionMedicaPrimaria.asmx.cs">
+      <DependentUpon>ServiceReporteAtencionMedicaPrimaria.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceReporteEvalMedicaCandidatos.asmx.cs">
+      <DependentUpon>ServiceReporteEvalMedicaCandidatos.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceReporteIndicadores.asmx.cs">
+      <DependentUpon>ServiceReporteIndicadores.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceReportes.asmx.cs">
+      <DependentUpon>ServiceReportes.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceSubEmpresa.asmx.cs">
+      <DependentUpon>ServiceSubEmpresa.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServiceUsuarios.asmx.cs">
+      <DependentUpon>ServiceUsuarios.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Servicios\ServicioReporteMediciones.asmx.cs">
+      <DependentUpon>ServicioReporteMediciones.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WfAccesosADH.aspx.cs">
+      <DependentUpon>WfAccesosADH.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfAccesosADH.aspx.designer.cs">
+      <DependentUpon>WfAccesosADH.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfActividadesFisicas.aspx.cs">
+      <DependentUpon>WfActividadesFisicas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfActividadesFisicas.aspx.designer.cs">
+      <DependentUpon>WfActividadesFisicas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfAnalisis.aspx.cs">
+      <DependentUpon>WfAnalisis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfAnalisis.aspx.designer.cs">
+      <DependentUpon>WfAnalisis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfAntecedentes.aspx.cs">
+      <DependentUpon>WfAntecedentes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfAntecedentes.aspx.designer.cs">
+      <DependentUpon>WfAntecedentes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfAyuda.aspx.cs">
+      <DependentUpon>WfAyuda.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfAyuda.aspx.designer.cs">
+      <DependentUpon>WfAyuda.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfBusquedaSocio.ascx.cs">
+      <DependentUpon>WfBusquedaSocio.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfBusquedaSocio.ascx.designer.cs">
+      <DependentUpon>WfBusquedaSocio.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WfBuzonDeQuejas.aspx.cs">
+      <DependentUpon>WfBuzonDeQuejas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfBuzonDeQuejas.aspx.designer.cs">
+      <DependentUpon>WfBuzonDeQuejas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfCargaMasiva.aspx.cs">
+      <DependentUpon>WfCargaMasiva.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfCargaMasiva.aspx.designer.cs">
+      <DependentUpon>WfCargaMasiva.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfCargasMasivas.aspx.cs">
+      <DependentUpon>WfCargasMasivas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfCargasMasivas.aspx.designer.cs">
+      <DependentUpon>WfCargasMasivas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfCarpetaDigital.aspx.cs">
+      <DependentUpon>WfCarpetaDigital.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfCarpetaDigital.aspx.designer.cs">
+      <DependentUpon>WfCarpetaDigital.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfCentroDeNotificaciones.aspx.cs">
+      <DependentUpon>WfCentroDeNotificaciones.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfCentroDeNotificaciones.aspx.designer.cs">
+      <DependentUpon>WfCentroDeNotificaciones.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfCentroDeTrabajo.aspx.cs">
+      <DependentUpon>WfCentroDeTrabajo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfCentroDeTrabajo.aspx.designer.cs">
+      <DependentUpon>WfCentroDeTrabajo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfConsultaNutricional.aspx.cs">
+      <DependentUpon>WfConsultaNutricional.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfConsultaNutricional.aspx.designer.cs">
+      <DependentUpon>WfConsultaNutricional.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfContadorPasos.aspx.cs">
+      <DependentUpon>WfContadorPasos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfContadorPasos.aspx.designer.cs">
+      <DependentUpon>WfContadorPasos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfCuestionarios.aspx.cs">
+      <DependentUpon>WfCuestionarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfCuestionarios.aspx.designer.cs">
+      <DependentUpon>WfCuestionarios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfDescargaArchivo.aspx.cs">
+      <DependentUpon>WfDescargaArchivo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfDescargaArchivo.aspx.designer.cs">
+      <DependentUpon>WfDescargaArchivo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfEmpresas.aspx.cs">
+      <DependentUpon>WfEmpresas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfEmpresas.aspx.designer.cs">
+      <DependentUpon>WfEmpresas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfError500.aspx.cs">
+      <DependentUpon>WfError500.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfError500.aspx.designer.cs">
+      <DependentUpon>WfError500.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfEscalaEstres.aspx.cs">
+      <DependentUpon>WfEscalaEstres.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfEscalaEstres.aspx.designer.cs">
+      <DependentUpon>WfEscalaEstres.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfEscalaEstresPdf.aspx.cs">
+      <DependentUpon>WfEscalaEstresPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfEscalaEstresPdf.aspx.designer.cs">
+      <DependentUpon>WfEscalaEstresPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfEstiloVida.aspx.cs">
+      <DependentUpon>WfEstiloVida.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfEstiloVida.aspx.designer.cs">
+      <DependentUpon>WfEstiloVida.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfEstiloVidaPdf.aspx.cs">
+      <DependentUpon>WfEstiloVidaPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfEstiloVidaPdf.aspx.designer.cs">
+      <DependentUpon>WfEstiloVidaPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfLicenciamiento.aspx.cs">
+      <DependentUpon>WfLicenciamiento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfLicenciamiento.aspx.designer.cs">
+      <DependentUpon>WfLicenciamiento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfLoginRedirect.aspx.cs">
+      <DependentUpon>WfLoginRedirect.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfLoginRedirect.aspx.designer.cs">
+      <DependentUpon>WfLoginRedirect.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPlanDeAccion.aspx.cs">
+      <DependentUpon>WfPlanDeAccion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPlanDeAccion.aspx.designer.cs">
+      <DependentUpon>WfPlanDeAccion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReporteEjecutivoCarpetaDigital.aspx.cs">
+      <DependentUpon>WfReporteEjecutivoCarpetaDigital.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReporteEjecutivoCarpetaDigital.aspx.designer.cs">
+      <DependentUpon>WfReporteEjecutivoCarpetaDigital.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReportePlanDeAccion.aspx.cs">
+      <DependentUpon>WfReportePlanDeAccion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReportePlanDeAccion.aspx.designer.cs">
+      <DependentUpon>WfReportePlanDeAccion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReportesAnalisis.aspx.cs">
+      <DependentUpon>WfReportesAnalisis.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReportesAnalisis.aspx.designer.cs">
+      <DependentUpon>WfReportesAnalisis.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfHistoriaClinica.aspx.cs">
+      <DependentUpon>WfHistoriaClinica.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfHistoriaClinica.aspx.designer.cs">
+      <DependentUpon>WfHistoriaClinica.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfHistoriaClinicaArchivo.aspx.cs">
+      <DependentUpon>WfHistoriaClinicaArchivo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfHistoriaClinicaArchivo.aspx.designer.cs">
+      <DependentUpon>WfHistoriaClinicaArchivo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfHistoriaClinicaPdf.aspx.cs">
+      <DependentUpon>WfHistoriaClinicaPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfHistoriaClinicaPdf.aspx.designer.cs">
+      <DependentUpon>WfHistoriaClinicaPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WFHistoriasClinicas.aspx.cs">
+      <DependentUpon>WFHistoriasClinicas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WFHistoriasClinicas.aspx.designer.cs">
+      <DependentUpon>WFHistoriasClinicas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfIdentificacion.aspx.cs">
+      <DependentUpon>WfIdentificacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfIdentificacion.aspx.designer.cs">
+      <DependentUpon>WfIdentificacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfImagenes.aspx.cs">
+      <DependentUpon>WfImagenes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfImagenes.aspx.designer.cs">
+      <DependentUpon>WfImagenes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfLogin.aspx.cs">
+      <DependentUpon>WfLogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfLogin.aspx.designer.cs">
+      <DependentUpon>WfLogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfLoginSocios.aspx.cs">
+      <DependentUpon>WfLoginSocios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfLoginSocios.aspx.designer.cs">
+      <DependentUpon>WfLoginSocios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfMediciones.aspx.cs">
+      <DependentUpon>WfMediciones.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfMediciones.aspx.designer.cs">
+      <DependentUpon>WfMediciones.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfMenu.aspx.cs">
+      <DependentUpon>WfMenu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfMenu.aspx.designer.cs">
+      <DependentUpon>WfMenu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfNotaEvolucion.aspx.cs">
+      <DependentUpon>WfNotaEvolucion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfNotaEvolucion.aspx.designer.cs">
+      <DependentUpon>WfNotaEvolucion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfNotaEvolucionPdf.aspx.cs">
+      <DependentUpon>WfNotaEvolucionPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfNotaEvolucionPdf.aspx.designer.cs">
+      <DependentUpon>WfNotaEvolucionPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPanelGeneral.aspx.cs">
+      <DependentUpon>WfPanelGeneral.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPanelGeneral.aspx.designer.cs">
+      <DependentUpon>WfPanelGeneral.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPdfSeguimiento.aspx.cs">
+      <DependentUpon>WfPdfSeguimiento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPdfSeguimiento.aspx.designer.cs">
+      <DependentUpon>WfPdfSeguimiento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPersonalEmpresa.aspx.cs">
+      <DependentUpon>WfPersonalEmpresa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPersonalEmpresa.aspx.designer.cs">
+      <DependentUpon>WfPersonalEmpresa.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPiramideOrg.aspx.cs">
+      <DependentUpon>WfPiramideOrg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPiramideOrg.aspx.designer.cs">
+      <DependentUpon>WfPiramideOrg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPlanFisico.aspx.cs">
+      <DependentUpon>WfPlanFisico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPlanFisico.aspx.designer.cs">
+      <DependentUpon>WfPlanFisico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPoliticas.aspx.cs">
+      <DependentUpon>WfPoliticas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPoliticas.aspx.designer.cs">
+      <DependentUpon>WfPoliticas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfPrevencion.aspx.cs">
+      <DependentUpon>WfPrevencion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfPrevencion.aspx.designer.cs">
+      <DependentUpon>WfPrevencion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReporteAtencionMedicaPrimaria.aspx.cs">
+      <DependentUpon>WfReporteAtencionMedicaPrimaria.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReporteAtencionMedicaPrimaria.aspx.designer.cs">
+      <DependentUpon>WfReporteAtencionMedicaPrimaria.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReporteEvalMedicaCandidatos.aspx.cs">
+      <DependentUpon>WfReporteEvalMedicaCandidatos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReporteEvalMedicaCandidatos.aspx.designer.cs">
+      <DependentUpon>WfReporteEvalMedicaCandidatos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReporteIndicadores.aspx.cs">
+      <DependentUpon>WfReporteIndicadores.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReporteIndicadores.aspx.designer.cs">
+      <DependentUpon>WfReporteIndicadores.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReporteMediciones.aspx.cs">
+      <DependentUpon>WfReporteMediciones.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReporteMediciones.aspx.designer.cs">
+      <DependentUpon>WfReporteMediciones.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReportesCargaMasiva.aspx.cs">
+      <DependentUpon>WfReportesCargaMasiva.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReportesCargaMasiva.aspx.designer.cs">
+      <DependentUpon>WfReportesCargaMasiva.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfReportesIdentificacion.aspx.cs">
+      <DependentUpon>WfReportesIdentificacion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfReportesIdentificacion.aspx.designer.cs">
+      <DependentUpon>WfReportesIdentificacion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfSeguimiento.aspx.cs">
+      <DependentUpon>WfSeguimiento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfSeguimiento.aspx.designer.cs">
+      <DependentUpon>WfSeguimiento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfSeguimientoPdf.aspx.cs">
+      <DependentUpon>WfSeguimientoPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfSeguimientoPdf.aspx.designer.cs">
+      <DependentUpon>WfSeguimientoPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfSubEmpresas.aspx.cs">
+      <DependentUpon>WfSubEmpresas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfSubEmpresas.aspx.designer.cs">
+      <DependentUpon>WfSubEmpresas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WfUsuarios.aspx.cs">
+      <DependentUpon>WfUsuarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WfUsuarios.aspx.designer.cs">
+      <DependentUpon>WfUsuarios.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="AppTema\App_Data\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{4A0DDDB5-7A95-4FBF-97CC-616D07737A77}" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Business\Business.csproj">
+      <Project>{c8cb6a53-333f-45cf-9fd8-e51c55464394}</Project>
+      <Name>Business</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Data\Data.csproj">
+      <Project>{121571b3-2a05-413b-9571-bc29bb6b61d9}</Project>
+      <Name>Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Entity\Entity.csproj">
+      <Project>{4ccb4df7-c3ca-4c20-b68b-f1e80eb829f7}</Project>
+      <Name>Entity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utils\Utils.csproj">
+      <Project>{3afa3de2-93f3-4cd2-bdfd-6ab4f77d9318}</Project>
+      <Name>Utils</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets')" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>63546</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:63546/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>https://femsaqa.adhw.com.mx/admin/</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

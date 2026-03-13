@@ -1,0 +1,85 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.24720.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ADHAdmin", "ADHAdmin\ADHAdmin.csproj", "{A725AB27-D1D0-4FAA-8027-377BF2785B53}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UIADH", "UIADH", "{2C6730F7-0359-4719-BABF-50131BB90D99}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BusinessADH", "BusinessADH", "{1ED37BC4-928E-41F6-973F-477982C7D230}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DataADH", "DataADH", "{47CFEC02-9EE0-4248-A756-A50BB24F3CAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data", "Data\Data.csproj", "{121571B3-2A05-413B-9571-BC29BB6B61D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Business", "Business\Business.csproj", "{C8CB6A53-333F-45CF-9FD8-E51C55464394}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Entity", "Entity\Entity.csproj", "{4CCB4DF7-C3CA-4C20-B68B-F1E80EB829F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utils", "Utils\Utils.csproj", "{3AFA3DE2-93F3-4CD2-BDFD-6AB4F77D9318}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A725AB27-D1D0-4FAA-8027-377BF2785B53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A725AB27-D1D0-4FAA-8027-377BF2785B53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A725AB27-D1D0-4FAA-8027-377BF2785B53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A725AB27-D1D0-4FAA-8027-377BF2785B53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{121571B3-2A05-413B-9571-BC29BB6B61D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{121571B3-2A05-413B-9571-BC29BB6B61D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{121571B3-2A05-413B-9571-BC29BB6B61D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{121571B3-2A05-413B-9571-BC29BB6B61D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8CB6A53-333F-45CF-9FD8-E51C55464394}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8CB6A53-333F-45CF-9FD8-E51C55464394}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8CB6A53-333F-45CF-9FD8-E51C55464394}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8CB6A53-333F-45CF-9FD8-E51C55464394}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4CCB4DF7-C3CA-4C20-B68B-F1E80EB829F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CCB4DF7-C3CA-4C20-B68B-F1E80EB829F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CCB4DF7-C3CA-4C20-B68B-F1E80EB829F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CCB4DF7-C3CA-4C20-B68B-F1E80EB829F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AFA3DE2-93F3-4CD2-BDFD-6AB4F77D9318}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AFA3DE2-93F3-4CD2-BDFD-6AB4F77D9318}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AFA3DE2-93F3-4CD2-BDFD-6AB4F77D9318}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AFA3DE2-93F3-4CD2-BDFD-6AB4F77D9318}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A725AB27-D1D0-4FAA-8027-377BF2785B53} = {2C6730F7-0359-4719-BABF-50131BB90D99}
+		{121571B3-2A05-413B-9571-BC29BB6B61D9} = {47CFEC02-9EE0-4248-A756-A50BB24F3CAC}
+		{C8CB6A53-333F-45CF-9FD8-E51C55464394} = {1ED37BC4-928E-41F6-973F-477982C7D230}
+		{4CCB4DF7-C3CA-4C20-B68B-F1E80EB829F7} = {1ED37BC4-928E-41F6-973F-477982C7D230}
+		{3AFA3DE2-93F3-4CD2-BDFD-6AB4F77D9318} = {1ED37BC4-928E-41F6-973F-477982C7D230}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 6
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://10.38.2.12:8080/tfs/alldohealthy1.0
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = ADHAdmin\\ADHAdmin.csproj
+		SccProjectTopLevelParentUniqueName1 = ADHAdminSol.sln
+		SccProjectName1 = ADHAdmin
+		SccLocalPath1 = ADHAdmin
+		SccProjectUniqueName2 = Data\\Data.csproj
+		SccProjectTopLevelParentUniqueName2 = ADHAdminSol.sln
+		SccProjectName2 = Data
+		SccLocalPath2 = Data
+		SccProjectUniqueName3 = Business\\Business.csproj
+		SccProjectTopLevelParentUniqueName3 = ADHAdminSol.sln
+		SccProjectName3 = Business
+		SccLocalPath3 = Business
+		SccProjectUniqueName4 = Entity\\Entity.csproj
+		SccProjectTopLevelParentUniqueName4 = ADHAdminSol.sln
+		SccProjectName4 = Entity
+		SccLocalPath4 = Entity
+		SccProjectUniqueName5 = Utils\\Utils.csproj
+		SccProjectTopLevelParentUniqueName5 = ADHAdminSol.sln
+		SccProjectName5 = Utils
+		SccLocalPath5 = Utils
+	EndGlobalSection
+EndGlobal

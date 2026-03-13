@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C8CB6A53-333F-45CF-9FD8-E51C55464394}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>com.inssoftmx.Business</RootNamespace>
+    <AssemblyName>Business</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BusAbstracta.cs" />
+    <Compile Include="BusAccesos.cs" />
+    <Compile Include="BusAccesoUsuarios.cs" />
+    <Compile Include="BusActividadesDeportivas.cs" />
+    <Compile Include="BusActividadesDeportivasImgDefault.cs" />
+    <Compile Include="BusActividadesFisicasPorPlan.cs" />
+    <Compile Include="BusAgentesExposicion.cs" />
+    <Compile Include="BusAntecedentesFamiliares.cs" />
+    <Compile Include="BusAntecedentesLaborales.cs" />
+    <Compile Include="BusAntecedentesPersonalesNoPatologicos.cs" />
+    <Compile Include="BusAuxiliaresDiagnosticos.cs" />
+    <Compile Include="BusAyuda.cs" />
+    <Compile Include="BusBuzonDeQuejas.cs" />
+    <Compile Include="BusCargaMasiva.cs" />
+    <Compile Include="BusCarpetaDigital.cs" />
+    <Compile Include="BusCatAntecedentesPersonalesPatologicos.cs" />
+    <Compile Include="BusCatAreaDeSalud.cs" />
+    <Compile Include="BusCatCategoria.cs" />
+    <Compile Include="BusCatDivision.cs" />
+    <Compile Include="BusCatEscolaridades.cs" />
+    <Compile Include="BusCatEstadoCivil.cs" />
+    <Compile Include="BusCatEstatalBinomio.cs" />
+    <Compile Include="BusCatFlexibilidadMediciones.cs" />
+    <Compile Include="BusCatLugarTrabajo.cs" />
+    <Compile Include="BusCatNacionalidad.cs" />
+    <Compile Include="BusCatNivelPusto.cs" />
+    <Compile Include="BusCentroDeNotificaciones.cs" />
+    <Compile Include="BusCentroDeTrabajo.cs" />
+    <Compile Include="BusCatRegionPlanta.cs" />
+    <Compile Include="BusCatReligion.cs" />
+    <Compile Include="BusCatTerritorio.cs" />
+    <Compile Include="BusCatTipoActividadDeportiva.cs" />
+    <Compile Include="BusCatTipoAtencionMedica.cs" />
+    <Compile Include="BusCatTipoFiltroPlanFisico.cs" />
+    <Compile Include="BusCatTipoRiesgo.cs" />
+    <Compile Include="BusCatUnidadNegocio.cs" />
+    <Compile Include="BusConclucionesHistoriaClinica.cs" />
+    <Compile Include="BusConfiguracionesEmpresas.cs" />
+    <Compile Include="BusEmpleado.cs" />
+    <Compile Include="BusEnvioCorreo.cs" />
+    <Compile Include="BusEscalaDeEstres.cs" />
+    <Compile Include="BusEstiloDeVida.cs" />
+    <Compile Include="BusEvolucionMedica.cs" />
+    <Compile Include="BusCodigosPostales.cs" />
+    <Compile Include="BusEmpresas.cs" />
+    <Compile Include="BusExploracionFisica.cs" />
+    <Compile Include="BusHitoriaClinica.cs" />
+    <Compile Include="BusIdentificacion.cs" />
+    <Compile Include="BusIncapacidades.cs" />
+    <Compile Include="BusLesionesDeportivas.cs" />
+    <Compile Include="BusLicenciamiento.cs" />
+    <Compile Include="BusMedicion.cs" />
+    <Compile Include="BusNom035.cs" />
+    <Compile Include="BusPanelGeneral.cs" />
+    <Compile Include="BusPersonalEmpresa.cs" />
+    <Compile Include="BusLogin.cs" />
+    <Compile Include="BusPiramideOrganizacional.cs" />
+    <Compile Include="BusPlanDeAccion.cs" />
+    <Compile Include="BusPlanFisico.cs" />
+    <Compile Include="BusPlanFisicoDet.cs" />
+    <Compile Include="BusPoliticas.cs" />
+    <Compile Include="BusPonderacionEmpleado.cs" />
+    <Compile Include="BusPreguntasSeccionHistoriaClinica.cs" />
+    <Compile Include="BusPrevencion.cs" />
+    <Compile Include="BusReporteAtencionMedicaPrimaria.cs" />
+    <Compile Include="BusReporteEvalMedicaCandidatos.cs" />
+    <Compile Include="BusReporteIndicadores.cs" />
+    <Compile Include="BusReporteMediciones.cs" />
+    <Compile Include="BusRespuestasPreguntasHistoriaClinica.cs" />
+    <Compile Include="BusRetos.cs" />
+    <Compile Include="BusRoles.cs" />
+    <Compile Include="BusSegmentacionOrganizacional.cs" />
+    <Compile Include="BusSeguridadAcceso.cs" />
+    <Compile Include="BusSeguridadContrasenas.cs" />
+    <Compile Include="BusSignosySintomas.cs" />
+    <Compile Include="BusPushNotification.cs" />
+    <Compile Include="BusSchedulerConfig.cs" />
+    <Compile Include="BusTipoReto.cs" />
+    <Compile Include="BusAnalisis.cs" />
+    <Compile Include="obj\Debug\TemporaryGeneratedFile_036C0B5B-1481-4323-8D20-8F5ADCB23D92.cs" />
+    <Compile Include="obj\Debug\TemporaryGeneratedFile_5937a670-0e60-4077-877b-f7221da3dda1.cs" />
+    <Compile Include="obj\Debug\TemporaryGeneratedFile_E7A71F73-0F8D-4B9B-B56E-8E70B10BC5D3.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\Data.dll" />
+    <Content Include="bin\Debug\Entity.dll" />
+    <Content Include="bin\Debug\Utils.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Release\" />
+    <Folder Include="obj\Debug\TempPE\" />
+    <Folder Include="obj\Release\TempPE\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Data\Data.csproj">
+      <Project>{121571b3-2a05-413b-9571-bc29bb6b61d9}</Project>
+      <Name>Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Entity\Entity.csproj">
+      <Project>{4ccb4df7-c3ca-4c20-b68b-f1e80eb829f7}</Project>
+      <Name>Entity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utils\Utils.csproj">
+      <Project>{3afa3de2-93f3-4cd2-bdfd-6ab4f77d9318}</Project>
+      <Name>Utils</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

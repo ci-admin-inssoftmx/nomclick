@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{121571B3-2A05-413B-9571-BC29BB6B61D9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>com.inssoftmx.Data</RootNamespace>
+    <AssemblyName>Data</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AgenteEncuestaEntities">
+      <HintPath>..\packages\DLLs\AgenteEncuestaEntities.dll</HintPath>
+    </Reference>
+    <Reference Include="AgenteEncuestaFramework">
+      <HintPath>..\packages\DLLs\AgenteEncuestaFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel">
+      <HintPath>..\..\..\..\..\..\..\DDLs\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DatAnalisis.cs" />
+    <Compile Include="DatActividadesDeportivas.cs" />
+    <Compile Include="DatActividadesDeportivasImgDefault.cs" />
+    <Compile Include="DatActividadesFisicasPorPlan.cs" />
+    <Compile Include="DatAntecedentesLaborales.cs" />
+    <Compile Include="DatAntecedentesPersonalesNoPatologicos.cs" />
+    <Compile Include="DatAuxiliaresDiagnósticos.cs" />
+    <Compile Include="DatAyuda.cs" />
+    <Compile Include="DatBuzonDeQuejas.cs" />
+    <Compile Include="DatCargaMasiva.cs" />
+    <Compile Include="DatCarpetaDigital.cs" />
+    <Compile Include="DatCatAreaDeSalud.cs" />
+    <Compile Include="DatCatCategoria.cs" />
+    <Compile Include="DatCatDivision.cs" />
+    <Compile Include="DatCatEscolaridades.cs" />
+    <Compile Include="DatCatEstadoCivil.cs" />
+    <Compile Include="DatCatEstatalBinomio.cs" />
+    <Compile Include="DatCatFlexibilidadMediciones.cs" />
+    <Compile Include="DatCatLugarTrabajo.cs" />
+    <Compile Include="DatCatNacionalidades.cs" />
+    <Compile Include="DatCatNivelPuesto.cs" />
+    <Compile Include="DatCatRegionPlanta.cs" />
+    <Compile Include="DatCatReligionescs.cs" />
+    <Compile Include="DatCatTerritorio.cs" />
+    <Compile Include="DatCatTipoActividadDeportiva.cs" />
+    <Compile Include="DatCatTipoFiltroPlanFisico.cs" />
+    <Compile Include="DatCatTipoRiesgo.cs" />
+    <Compile Include="DatCatUnidadNegocio.cs" />
+    <Compile Include="DatCentroDeNotificaciones.cs" />
+    <Compile Include="DatCentroDeTrabajo.cs" />
+    <Compile Include="DatConclucionesHistoriaClinica.cs" />
+    <Compile Include="DatEnvioCorreo.cs" />
+    <Compile Include="DatEscalaDeEstres.cs" />
+    <Compile Include="DatEstiloDeVida.cs" />
+    <Compile Include="DatExploracionFisica.cs" />
+    <Compile Include="DatHistoriaClinica.cs" />
+    <Compile Include="DatIdentificacion.cs" />
+    <Compile Include="DatIncapacidades.cs" />
+    <Compile Include="DatLesionesDeportivas.cs" />
+    <Compile Include="DatLicenciamiento.cs" />
+    <Compile Include="DatLogin.cs" />
+    <Compile Include="DatMedicion.cs" />
+    <Compile Include="DatNom035.cs" />
+    <Compile Include="DatPanelGeneral.cs" />
+    <Compile Include="DatPersonalEmpresa.cs" />
+    <Compile Include="DatPlanDeAccion.cs" />
+    <Compile Include="DatPlanFisico.cs" />
+    <Compile Include="DatPlanFisicoDet.cs" />
+    <Compile Include="DatPoliticas.cs" />
+    <Compile Include="DatPonderacionEmpleado.cs" />
+    <Compile Include="DatPreguntasSeccionHistoriaClinica.cs" />
+    <Compile Include="DatPrevencion.cs" />
+    <Compile Include="DatPushNotification.cs" />
+    <Compile Include="DatAccesos.cs" />
+    <Compile Include="DatAccesoUsuarios.cs" />
+    <Compile Include="DatAgentesExposicion.cs" />
+    <Compile Include="DatAntecedentesFamiliares.cs" />
+    <Compile Include="DatCatAntecedentesPersonalesPatologicos.cs" />
+    <Compile Include="DatCodigosPostales.cs" />
+    <Compile Include="DatConfiguracionesEmpresas.cs" />
+    <Compile Include="DatEmpleado.cs" />
+    <Compile Include="DatEmpresas.cs" />
+    <Compile Include="DatPiramideOrganizacional.cs" />
+    <Compile Include="DatCatTipoAtencionMedica.cs" />
+    <Compile Include="DatEvolucionMedica.cs" />
+    <Compile Include="DatReporteAtencionMedicaPrimaria.cs" />
+    <Compile Include="DatReporteEvalMedicaCandidatos.cs" />
+    <Compile Include="DatReporteIndicadores.cs" />
+    <Compile Include="DatReporteMediciones.cs" />
+    <Compile Include="DatRespuestasPreguntasHistoriaClinica.cs" />
+    <Compile Include="DatRetos.cs" />
+    <Compile Include="DatRoles.cs" />
+    <Compile Include="DatSchedulerConfig.cs" />
+    <Compile Include="DatSegmentacionOrganizacional.cs" />
+    <Compile Include="DatSeguridadAcceso.cs" />
+    <Compile Include="DatSignosySintomas.cs" />
+    <Compile Include="DatTipoReto.cs" />
+    <Compile Include="DatUtEnvioCorreos.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Entity\Entity.csproj">
+      <Project>{4ccb4df7-c3ca-4c20-b68b-f1e80eb829f7}</Project>
+      <Name>Entity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utils\Utils.csproj">
+      <Project>{3afa3de2-93f3-4cd2-bdfd-6ab4f77d9318}</Project>
+      <Name>Utils</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
